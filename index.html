@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal — Quem Sou Eu.">
+  <title>Quem Sou Eu | Raphael</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">R<span>.</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a><a href="#interesses">Interesses</a><a href="#momentos">Momentos</a><a href="#futuro">Futuro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <p class="eyebrow">PORTFÓLIO PESSOAL · 2026</p>
+      <h1>QUEM<br><em>SOU EU?</em></h1>
+      <div class="hero-bottom">
+        <p>Um pouco sobre minha história, meus interesses e aquilo que quero construir.</p>
+        <a class="round-link" href="#sobre" aria-label="Conhecer mais">↓</a>
+      </div>
+      <span class="hero-number">01 — 05</span>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="section-label">01 / APRESENTAÇÃO</div>
+      <div class="section-content">
+        <h2>Prazer,<br><em>Raphael.</em></h2>
+        <div class="about-grid">
+          <img class="about-photo zoomable" src="foto-perfil.jpg" alt="Foto de Raphael" tabindex="0" role="button">
+          <div class="about-copy">
+            <p class="lead">Sou alguém criativo.</p>
+            <p>Tento descontrair com piadas e sempre procuro ser alegre, mesmo que às vezes eu seja um pouquinho ignorante.</p>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section interests" id="interesses">
+      <div class="section-label">02 / INTERESSES</div>
+      <div class="section-content">
+        <h2>O que gosto<br>de <em>fazer.</em></h2>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <div class="card-index">01 — APRENDER</div>
+            <img class="zoomable" src="https://i.redd.it/g85hfz93en9c1.jpeg" alt="Arte promocional de Akuma, personagem de Street Fighter" loading="lazy" tabindex="0" role="button">
+            <h3>Aprender coisas novas</h3>
+            <p>Gosto de aprender e explorar assuntos novos, especialmente no universo dos jogos. Personagens e jogos de luta, como Street Fighter, também despertam minha curiosidade.</p>
+          </article>
+          <article class="interest-card featured">
+            <div class="card-index">02 — MEU FAVORITO</div>
+            <img class="zoomable" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIC48tDGMe4Q8t-AvWYmHbpRmByGvcZU8lYiul-Qsh53NY2QMmSfdWcsU&s=10" alt="Cena de Shadow of the Colossus com Wander diante de um colosso" loading="lazy" tabindex="0" role="button">
+            <h3>Jogos single player</h3>
+            <p>Gosto de jogos single player, principalmente aqueles com mundos marcantes, exploração e histórias que ficam na memória. <strong>Shadow of the Colossus</strong> é meu jogo favorito.</p>
+          </article>
+          <article class="interest-card career">
+            <div class="card-index">03 — INTERESSE PROFISSIONAL</div>
+            <!-- Salve a imagem do vídeo do TikTok como "programador-senior.jpg" nesta pasta.
+                 Enquanto ela não existir, aparece uma arte provisória. -->
+            <img class="zoomable" src="programador-senior.jpg" alt="Imagem sobre a jornada para se tornar programador sênior" loading="lazy" tabindex="0" role="button"
+                 onerror="this.onerror=null;this.src=window.DEV_FALLBACK">
+            <div>
+              <h3>Virar programador sênior</h3>
+              <p>Meu objetivo profissional é me tornar um programador sênior: estudar todos os dias, escrever código cada vez melhor e ganhar a experiência de quem resolve problemas difíceis com clareza.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section moments" id="momentos">
+      <div class="section-label">03 / MEMÓRIAS</div>
+      <div class="section-content">
+        <h2>Momentos que<br><em>me marcaram.</em></h2>
+        <div class="moment-box">
+          <figure class="album">
+            <img class="zoomable" src="https://i.scdn.co/image/ab67616d0000b27343c795918eec7e915043ad39" alt="Capa do álbum A Odisseia do Neguinho Violento e Vingativo, de D$ Luqi" loading="lazy" tabindex="0" role="button">
+            <figcaption>D$ Luqi — <em>A Odisseia do Neguinho Violento e Vingativo</em> (2025)</figcaption>
+          </figure>
+          <div class="moment-copy">
+            <p class="lead">Ouvir pela primeira vez o álbum do meu artista brasileiro favorito.</p>
+            <p>O momento que mais me marcou foi ouvir <strong>A Odisseia do Neguinho Violento e Vingativo</strong>, de D$ Luqi. O álbum retrata a vivência de um jovem negro, e eu me identifiquei muito com ela.</p>
+            <p>Por mais introspectivo que seja, é em faixas como <strong>“Mais Um Brasileiro Miscigenado”</strong> que vejo uma parte de mim sendo cantada.</p>
+            <!-- Se quiser, cole aqui o trecho da letra que você citou, dentro de uma tag <blockquote>. -->
+            <p>Esse álbum é de 2025 e, quando o ouvi, mudei minha visão sobre assuntos raciais e sociais e sobre coisas que aconteceram comigo. Eu ainda não entendia o nível de seriedade dessas questões. Conheci pessoas que foram preconceituosas várias vezes e eu não tinha discernimento suficiente para debater e contrariar esses pensamentos.</p>
+            <blockquote>“Ser gay é uma doença.”</blockquote>
+            <p>Foram essa frase e outras parecidas que eu não tive coragem de contrariar, porque via essas pessoas como amigas. Mesmo não fazendo parte dessa comunidade, é dever de bom senso me opor a esse tipo de pensamento.</p>
+          </div>
+        </div>
+        <div class="video-box">
+          <p class="video-title">Ouça a faixa que me marcou</p>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/MWJFNuFCZdU" title="D$ Luqi - MAIS UM BRASILEIRO MISCIGENADO (Official Visualizer)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=MWJFNuFCZdU" target="_blank" rel="noopener">Abrir no YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section future" id="futuro">
+      <div class="section-label">04 / PRÓXIMOS PASSOS</div>
+      <div class="section-content">
+        <p class="eyebrow">OLHANDO PARA FRENTE</p>
+        <h2>O melhor ainda<br><em>está por vir.</em></h2>
+        <p class="future-copy">Quero continuar aprendendo, desenvolvendo minhas habilidades e me tornar um programador sênior. Também quero ter coragem de me posicionar contra o preconceito sempre que ele aparecer.</p>
+        <p class="edit-note">[Personalize com seus objetivos]</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>RAPHAEL · PORTFÓLIO</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
